@@ -8,7 +8,7 @@ langchain-mistralai==1.1.1
 mistralai==1.12.4
 numpy==2.4.2
 pandas==3.0.1
-pytest==9.0.2
+pytest==9.0.3
 python-dotenv==1.2.1
 sentence-transformers==5.2.3
 uvicorn==0.41.0
